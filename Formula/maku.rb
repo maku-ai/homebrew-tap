@@ -1,5 +1,5 @@
 class Maku < Formula
-  desc "Maku CLI: run AI apps, manage skills, connect MCP servers"
+  desc "Run AI apps, manage skills and connect MCP servers from the terminal"
   homepage "https://maku.ai"
   version "1.30.7"
 
@@ -33,6 +33,6 @@ class Maku < Formula
   end
 
   test do
-    assert_match version.to_s, shell_output("#{bin}/maku version")
+    assert_match version.to_s, shell_output("#{bin}/maku version --short")
   end
 end
