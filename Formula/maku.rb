@@ -1,25 +1,25 @@
 class Maku < Formula
   desc "Run AI apps, manage skills and connect MCP servers from the terminal"
   homepage "https://maku.ai"
-  version "1.30.17"
+  version "1.30.18"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://dist.maku.ai/cli/v1.30.17/inferencesh-cli-v1.30.17-darwin-arm64.tar.gz"
-      sha256 "f9d2f1e2e85a33e9a214be5094455d35fcc0fc2deaa79b5795a6702328582b74"
+      url "https://dist.maku.ai/cli/v1.30.18/inferencesh-cli-v1.30.18-darwin-arm64.tar.gz"
+      sha256 "4edbb5e38ceac4f9d335526ccd916093b8a6ed46cc14bd6bd409e8974b4c5f4d"
     else
-      url "https://dist.maku.ai/cli/v1.30.17/inferencesh-cli-v1.30.17-darwin-amd64.tar.gz"
-      sha256 "fc24e2da01692d96babaa70a7cac8bccc848574353c7970a82f2f0edf91e0c9f"
+      url "https://dist.maku.ai/cli/v1.30.18/inferencesh-cli-v1.30.18-darwin-amd64.tar.gz"
+      sha256 "6bcb05355b218893c35d496b389d29d6b8bce31407d967a087a7800bb4906849"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://dist.maku.ai/cli/v1.30.17/inferencesh-cli-v1.30.17-linux-arm64.tar.gz"
-      sha256 "f4fb42f13be11ec6f71c464c45b4d4324a704d6e2a0222ee8460e153b38b96da"
+      url "https://dist.maku.ai/cli/v1.30.18/inferencesh-cli-v1.30.18-linux-arm64.tar.gz"
+      sha256 "edddd22bcf4eb6c2cc3f52d8ca0d91c62d613d5394dd54e06eebff96d2ab0ea1"
     else
-      url "https://dist.maku.ai/cli/v1.30.17/inferencesh-cli-v1.30.17-linux-amd64.tar.gz"
-      sha256 "acd355546bd870e64f89eac8ae729afd70b94f6875b9ec4b01086e1b7ebb4a77"
+      url "https://dist.maku.ai/cli/v1.30.18/inferencesh-cli-v1.30.18-linux-amd64.tar.gz"
+      sha256 "ca629f4f629565a2d2845a36b4634ca78f0a23c2517a2951c247cf72b1ca1d08"
     end
   end
 
